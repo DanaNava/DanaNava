@@ -1,26 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="170" viewBox="0 0 900 170">
-  <!-- Fondo muy suave -->
-  <rect width="900" height="170" rx="14" fill="#FBF8F1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="130" viewBox="0 0 900 130">
+  <defs>
+    <!-- Brillo que recorre las letras -->
+    <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="300" y2="0">
+      <stop offset="0"    stop-color="#6B8F6E"/>
+      <stop offset="0.38" stop-color="#6B8F6E"/>
+      <stop offset="0.5"  stop-color="#D9E8D0"/>
+      <stop offset="0.62" stop-color="#6B8F6E"/>
+      <stop offset="1"    stop-color="#6B8F6E"/>
+      <animateTransform attributeName="gradientTransform" type="translate"
+        values="-350 0; 950 0" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
 
   <!-- Nombre -->
-  <text x="450" y="84" text-anchor="middle"
+  <text x="450" y="64" text-anchor="middle"
         font-family="Georgia, 'Palatino Linotype', 'Times New Roman', serif"
-        font-size="42" fill="#2F3E34" letter-spacing="2" opacity="0">
-    Dana Nava
-    <animate attributeName="opacity" values="0;1" dur="1.8s" fill="freeze"/>
+        font-size="48" letter-spacing="9" fill="url(#shine)" opacity="0">
+    DANA NAVA
+    <animate attributeName="opacity" values="0;1" dur="2s" fill="freeze"/>
   </text>
 
-  <!-- Línea corta -->
-  <line x1="405" y1="106" x2="495" y2="106" stroke="#8FAE8B" stroke-width="1"
-        stroke-dasharray="90" stroke-dashoffset="90">
-    <animate attributeName="stroke-dashoffset" values="90;0" dur="1.5s" begin="0.6s" fill="freeze"/>
+  <!-- Línea fina que se dibuja -->
+  <line x1="380" y1="84" x2="520" y2="84" stroke="#8FAE8B" stroke-width="1"
+        stroke-dasharray="140" stroke-dashoffset="140">
+    <animate attributeName="stroke-dashoffset" values="140;0" dur="1.8s" begin="0.8s" fill="freeze"/>
   </line>
 
   <!-- Subtítulo -->
-  <text x="450" y="136" text-anchor="middle"
+  <text x="450" y="108" text-anchor="middle"
         font-family="Georgia, 'Palatino Linotype', serif"
-        font-size="12" fill="#6B7F6E" letter-spacing="5" opacity="0">
+        font-size="11" letter-spacing="5" fill="#7C9A80" opacity="0">
     SOFTWARE ENGINEERING STUDENT
-    <animate attributeName="opacity" values="0;1" dur="1.5s" begin="0.9s" fill="freeze"/>
+    <animate attributeName="opacity" values="0;1" dur="1.6s" begin="1.2s" fill="freeze"/>
   </text>
+
+  <!-- Chispitas -->
+  <g fill="#A8C3A0">
+    <path d="M178 40 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z">
+      <animate attributeName="opacity" values="0;1;0" dur="3.4s" begin="1s" repeatCount="indefinite"/>
+    </path>
+    <path d="M722 30 l1.5 4.5 4.5 1.5 -4.5 1.5 -1.5 4.5 -1.5 -4.5 -4.5 -1.5 4.5 -1.5z">
+      <animate attributeName="opacity" values="0;1;0" dur="4s" begin="2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M690 78 l1.5 4.5 4.5 1.5 -4.5 1.5 -1.5 4.5 -1.5 -4.5 -4.5 -1.5 4.5 -1.5z">
+      <animate attributeName="opacity" values="0;1;0" dur="3.8s" begin="0.4s" repeatCount="indefinite"/>
+    </path>
+  </g>
 </svg>
