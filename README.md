@@ -2,15 +2,15 @@
 
 <img src="./assets/banner.svg" alt="Dana Nava, Software Engineering Student" width="100%" />
 
-<br/>
+<i>Curious about how technology works. Interested in logic, problem-solving,<br/>and building software that creates value.</i>
 
-<a href="https://www.linkedin.com/in/dana-nava-856b60404/"><img src="https://img.shields.io/badge/LinkedIn-Connect-4F6F52?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:dnava2@ucol.mx"><img src="https://img.shields.io/badge/Email-Contact-8FAE8B?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<img src="https://img.shields.io/badge/Mexico-Colima-C9D6BF?style=for-the-badge&logo=googlemaps&logoColor=2F3E34" />
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/dana-nava-856b60404/"><img src="https://img.shields.io/badge/LinkedIn-Connect-4F6F52?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:dnava2@ucol.mx"><img src="https://img.shields.io/badge/Email-Contact-8FAE8B?style=flat-square&logo=gmail&logoColor=white" /></a>
+<img src="https://img.shields.io/badge/Mexico-Colima-C9D6BF?style=flat-square&logo=googlemaps&logoColor=2F3E34" />
 
 </div>
-
-<br/>
 
 <h2 align="center">✦ &nbsp; T E C H &nbsp; S T A C K &nbsp; ✦</h2>
 
